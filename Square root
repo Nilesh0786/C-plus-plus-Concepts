@@ -1,0 +1,42 @@
+/******************************************************************************
+
+Welcome to GDB Online.
+GDB online is an online compiler and debugger tool for C, C++, Python, Java, PHP, Ruby, Perl,
+C#, OCaml, VB, Swift, Pascal, Fortran, Haskell, Objective-C, Assembly, HTML, CSS, JS, SQLite, Prolog.
+Code, Compile, Run and Debug online from anywhere in world.
+
+*******************************************************************************/
+class Solution {
+    public int mySqrt(int x) {
+        long num  i =1;
+        if(x<=1){
+            return x;
+        }
+        
+        
+        while(i<=x/2){
+
+            if(i*i==x)
+            {
+                return i;
+            }
+            else if(i*i <x && (i+1)*(i+1)>x)
+            {
+                return i;
+            }
+            else{
+            i++;
+            }
+        }
+     return 0;    
+    }
+    int main (){
+        int n;
+        cout<<"Eneter your no:";
+        cin>>n;
+        Solution s;
+        
+        cout<<"No:"<<s.mySqrt(n);
+    }
+   
+}
